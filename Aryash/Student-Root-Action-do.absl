@@ -1,0 +1,35 @@
+﻿import ABSL;
+// Query
+var query=Student.QueryByElements;
+
+var selection_parm = query.CreateSelectionParams(); 
+selection_parm.Add(query.StudentID,"I","EQ",this.StudentID);
+selection_parm.Add(query.StudentName,"I","EQ",this.StudentName);
+
+var result_main= query.Execute(selection_parm);
+
+if(result_main.Count()>0){
+	result_main.GetFirst().StudentName="Aryash";
+}
+
+ // CRUD
+
+ var result = Student.Retrieve(this.StudentID);
+
+ if(result.IsSet()){
+	result.StudentName="Aryash";
+	result.Delete();
+ }
+
+
+ // Create 
+
+ var new_student: elementsof Student;
+ new_student.StudentName ="Aryash";
+ new_student.StudentID = "1234";
+ new_student.Address = "Amlidih";
+ new_student.RollNumber = "16";
+ new_student.Stream = "Science";
+ new_student.Contact = "918982910";
+ Student.Create(new_student);
+

@@ -1,0 +1,18 @@
+﻿import AP.Common.GDT as apCommonGDT;
+
+businessobject ARYSalesInfo {
+
+        [AlternativeKey] [Label("Sale Order ID")] element salesOrderID : ID;
+        [Label("Sale Order Description")] element salesOrderDesc : LANGUAGEINDEPENDENT_LONG_Description;
+        [Label("Sale Order Date")] element SalesOrderDate : Date; 
+        [Label("Customer ID")] element CustomerID : BusinessPartnerInternalID;
+        [Label("Customer Name")] element CustomerName : LANGUAGEINDEPENDENT_LONG_Description;
+        [Label("Total Sale Order Price")] element SalesOrderPrice : Amount;
+
+        node ItemProduct[0,n]{
+            [Label("Product ID")] element ProductID : ProductInternalID;
+            [Label("Product Description")] element ProductDesc : LANGUAGEINDEPENDENT_LONG_Description;
+            [Label("Product Quantity")] element ProductQty : Quantity;
+            [Label("Product Price")] element ProductPrice : Amount;
+        }
+}

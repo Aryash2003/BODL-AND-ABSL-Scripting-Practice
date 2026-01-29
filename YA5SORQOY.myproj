@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{AC959CD1-5A2C-4306-BE72-259804B01F08}</ProjectGuid>
+    <ProjectType>CopernicusProject</ProjectType>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Name>YA5SORQOY</Name>
+    <RootNamespace>YA5SORQOY</RootNamespace>
+    <RepositoryNamespace>http://refsystems.sap.com/YA5SORQOY_</RepositoryNamespace>
+    <RuntimeNamespacePrefix>YA5SORQOY_</RuntimeNamespacePrefix>
+    <RepositoryRootFolder>/YA5SORQOY_MAIN</RepositoryRootFolder>
+    <DefaultProcessComponent>YA5SORQOY_YA5SORQOY</DefaultProcessComponent>
+    <DevelopmentPackage>$YA5SORQOY_DEV</DevelopmentPackage>
+    <XRepSolution>YA5SORQOY_MAIN</XRepSolution>
+    <BCSourceFolderInXRep>/YA5SORQOY_BC/SRC</BCSourceFolderInXRep>
+    <ProjectSourceFolderinXRep>/YA5SORQOY_MAIN/SRC</ProjectSourceFolderinXRep>
+    <DeploymentUnit>FOUNDATION</DeploymentUnit>
+    <CompilerVersion>1302_FP15</CompilerVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Aryash" />
+    <Folder Include="CUSTOM_OBJECT" />
+    <Folder Include="CUSTOM_BUSINESS_CONFIG" />
+    <Folder Include="Final_Standard_ext" />
+    <Folder Include="Practice_final" />
+    <Folder Include="Standard_Aryash" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Aryash\CustomECForOpportunity.EC.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Hobbies-Action-test1.absl">
+      <DependentUpon>Aryash\Student-Hobbies.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Hobbies.node">
+      <DependentUpon>Aryash\Student.bo</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Action-DeleteStudent.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Action-do.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Action-Go.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Action-test.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Event-AfterModify.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Event-BeforeSave.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root-Validation-OnSave.absl">
+      <DependentUpon>Aryash\Student-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Root.node">
+      <DependentUpon>Aryash\Student.bo</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Subject-Action-test.absl">
+      <DependentUpon>Aryash\Student-Subject.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student-Subject.node">
+      <DependentUpon>Aryash\Student.bo</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Aryash\Student.bo">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_OWL.OWL.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_QC.QC.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_QT.QT.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_QV.QV.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_TI.TI.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_TT.TT.uidataobject">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_WCF.WCF.uiwoc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Aryash\Student_WCView.WCVIEW.uiwocview">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo.bo">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo_OIF.OIF.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo_OWL.OWL.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo_PTP.PTP.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo_QA.QA.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo_WCF.WCF.uiwoc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARYSalesInfo_WCView.WCVIEW.uiwocview">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ARY_SalesInfo.csd">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ManageARYSalesInfoIn.webservice">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="CUSTOM_OBJECT\ManageARYSalesInfoIn.wsauth">
+      <DependentUpon>CUSTOM_OBJECT\ManageARYSalesInfoIn.webservice</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-CaseTeam-Event-AfterLoading.absl">
+      <DependentUpon>Practice_final\Case-CaseTeam.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-CaseTeam-Event-AfterModify.absl">
+      <DependentUpon>Practice_final\Case-CaseTeam.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-CaseTeam-Event-BeforeSave.absl">
+      <DependentUpon>Practice_final\Case-CaseTeam.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-CaseTeam-Event-OnDelete.absl">
+      <DependentUpon>Practice_final\Case-CaseTeam.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-CaseTeam-Validation-OnSave.absl">
+      <DependentUpon>Practice_final\Case-CaseTeam.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-CaseTeam.node">
+      <DependentUpon>Practice_final\Case.bo</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Action-Assign.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Action-Close.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Action-Escalate.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Action-Reopen.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Event-AfterLoading.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Event-AfterModify.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Event-BeforeSave.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Event-OnDelete.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root-Validation-OnSave.absl">
+      <DependentUpon>Practice_final\Case-Root.node</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case-Root.node">
+      <DependentUpon>Practice_final\Case.bo</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\Case.bo">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_Datasource01.ds">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_OWL.OWL.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_QC.QC.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_QT.QT.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_QV.QV.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_TI.TI.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_TT.TT.uidataobject">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_WCF.WCF.uiwoc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\Case_WCView.WCVIEW.uiwocview">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\ManageCaseIn.webservice">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Practice_final\ManageCaseIn.wsauth">
+      <DependentUpon>Practice_final\ManageCaseIn.webservice</DependentUpon>
+      <SubType>Code</SubType>
+    </Content>
+    <Content Include="Practice_final\New_EC1.EC.uicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Standard_Aryash\COD_Opportunity_TI.TI.xuicomponent">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Standard_Aryash\OpportunityExt.xbo">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="YA5SORQOY_B557BF33B00A8E.report">
+      <SubType>Content</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <BCSet Include="..\YA5SORQOY_BC\Aryash\Rating.codelist">
+      <SubType>BCSet</SubType>
+    </BCSet>
+    <BCSet Include="..\YA5SORQOY_BC\CUSTOM_BUSINESS_CONFIG\ARY_Sales19.bac">
+      <SubType>BCSet</SubType>
+    </BCSet>
+    <BCSet Include="..\YA5SORQOY_BC\Practice_final\CaseStatus.codelist">
+      <SubType>BCSet</SubType>
+    </BCSet>
+    <BCSet Include="..\YA5SORQOY_BC\Practice_final\CaseType.codelist">
+      <SubType>BCSet</SubType>
+    </BCSet>
+    <BCSet Include="..\YA5SORQOY_BC\Practice_final\Outcome.codelist">
+      <SubType>BCSet</SubType>
+    </BCSet>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+</Project>

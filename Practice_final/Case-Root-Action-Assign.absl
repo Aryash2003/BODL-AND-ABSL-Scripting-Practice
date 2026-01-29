@@ -1,0 +1,15 @@
+﻿var query = Case.QueryByElements;
+
+// Selection
+var selectionParams = query.CreateSelectionParams();
+selectionParams.Add(query.Status, "I", "EQ", "CREATED");
+
+// Execute
+var resultData = query.ExecuteDataOnly(selectionParams);
+
+if (resultData.Count() > 0)
+{
+    foreach(var data in resultData){
+        this.AssignRes=this.AssignRes+data.CaseID;
+    }
+}

@@ -1,0 +1,32 @@
+﻿import AP.Common.GDT as apCommonGDT;
+
+businessobject Student {
+        [Label("Student ID")] [AlternativeKey]element StudentID: ID;
+        [Label("Roll No")] element RollNumber :ID;
+        [Label("Student Name")] element StudentName : LANGUAGEINDEPENDENT_ENCRYPTED_MEDIUM_Name;
+        [Label("Address")] element Address : LANGUAGEINDEPENDENT_ENCRYPTED_LONG_Name;
+        [Label("Stream")] element Stream : LANGUAGEINDEPENDENT_ENCRYPTED_MEDIUM_Name;
+        [Label("Teacher Assigned")] element TeacherAssigned : LANGUAGEINDEPENDENT_ENCRYPTED_MEDIUM_Name;
+        [Label("Contact")] element Contact : PhoneNumberExtensionID;
+        [Label("Total_Marks")] element total_marks: NumberValue;
+        [Label("Avg_marks")] element avg_marks:NumberValue;
+        action Go;
+        action test;
+        action do;
+
+
+        node Subject [0,n]{
+            [Label("Subject ID")] element SubjectID : ID;
+            [Label("Subject Name")] element SubjectName : LANGUAGEINDEPENDENT_ENCRYPTED_MEDIUM_Name;
+            [Label("Marks")] element Marks : NumberValue;
+            [Label("Rating")] element Rating : RatingCode; 
+            action test;
+        }
+
+        node Hobbies[0,n]{
+            [Label("hobby name")] element Hobby :LANGUAGEINDEPENDENT_ENCRYPTED_MEDIUM_Name;
+            [Label("Hobby Rating")] element Rating : RatingCode;
+            action test1;
+        }
+        action DeleteStudent;
+}

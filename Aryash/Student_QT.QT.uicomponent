@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UXComponent xmlns:base="http://www.sap.com/a1s/cd/oberon/base-1.0" xmlns:uxv="http://www.sap.com/a1s/cd/oberon/uxview-1.0" xmlns:uxc="http://www.sap.com/a1s/cd/oberon/uxcontroller-1.0" id="1B59di_WYK2yFzVz$8iJQm" name="Student_QT" xmlns="http://www.sap.com/a1s/cd/oberon/uxcomponent-1.0" AuthorizationClassificationCode="Application" enableBackendOperationsClubbing="true">
+ <uxc:Interface id="t90Gxt2F445Kf8oOKUY1OP">
+  <uxc:InPorts id="93qBfKO07s270DBXh2fF9c">
+   <uxc:InPort id="WoOQ4Jj9r39N8FR2XQQ8TU" name="QuickView" portTypeReference="ThingNavigation" portTypePackage="/SAP_BYD_UI/SystemPortTypes.PTP.uicomponent" onFire="EditHandler" default="true" defaultSet="none" navBO="YA5SORQOY_SID1_TT" navBONS="http://sap.com/thingTypes" navBONode="Root" navOperation="QuickView">
+    <base:PropertyBag id="C6903vbWbfqqiTi1qcU9Q7">
+     <base:Property id="2e6ZW0h3k2rLvB647PSjxm" name="ISFRAMEWORKFIELD" value="True"/>
+     <base:Property id="1od77rZ7xCmFV2GD1QPso3" name="ISTHINGINPUT" value="False"/>
+    </base:PropertyBag>
+    <uxc:Parameter id="utgK0JY_PAfKb6ysnP2DpA" name="Key" bind="/Root/InportKey"/>
+   </uxc:InPort>
+  </uxc:InPorts>
+  <uxc:Configuration id="5z84oG0mrKUxMPbuUXK3Xm"/>
+ </uxc:Interface>
+ <uxc:Implementation id="hlbI5Jlv15Kn34xJGcb5w6">
+  <uxc:DataModel id="91TKWw8epctEd8cTn3se9H" name="Root" designtimeMainBOProxyName="Student" designtimeMainBOEsrNamespace="http://refsystems.sap.com/YA5SORQOY_">
+   <base:PropertyBag id="NWUU3w0bkDozYE1efzcw2s">
+    <base:Property id="orPpRN4rZr2xZhOCmsFVER" name="USERCHANGEDNAME" value="True"/>
+    <base:Property id="wyI0J2Z7OOtwkBQy0SE0oj" name="BINDINGSTATUS" value="OK"/>
+   </base:PropertyBag>
+   <uxc:Bind id="N$4gVkUvhtvGfbBZ_Q4bR9" proxyName="Student" field="Root" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+   <uxc:Structure id="yHMzrN97aAXe1rb5ntcB4S" name="$System">
+    <base:PropertyBag id="4Qk0f2V4ycKUFN0NbbSsZG">
+     <base:Property id="9q7I7qy5u3D482wp6B5Qij" name="BINDINGSTATUS" value="Internal"/>
+    </base:PropertyBag>
+    <uxc:Bind id="fU52JjJw_KluqR9Gsg6Z_G" proxyName="Student" field="Root" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    <uxc:DataField id="WvN8FUQt4R426t1ZgYi3Ow" name="IsThingDirty" type="boolean">
+     <base:PropertyBag id="1bBlMCDv7zUaw55ySY5L0E">
+      <base:Property id="jqxxU5E61Nl5U2M1AAp7oV" name="BINDINGSTATUS" value="Internal"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+   </uxc:Structure>
+   <uxc:Structure id="5M2MEA0fsFD5ts0QKGQOK4" name="$ThingHeader">
+    <base:PropertyBag id="My0WYijXx3oWL90uz5on5I">
+     <base:Property id="Rs0sWgCgRnJ7TIJJReR5Q3" name="USERCHANGEDNAME" value="True"/>
+     <base:Property id="cs2Wf0H3AaaOCjt0ZL9dMj" name="ISFRAMEWORKFIELD" value="True"/>
+    </base:PropertyBag>
+    <uxc:Bind id="fU52JjJw_KluqR9Gsg6Z_G" proxyName="Student" field="Root" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    <uxc:DataField id="QaFoeuZEo7c0gXm6C54nkt" name="ID" cctsType="identifier" type="string">
+     <base:PropertyBag id="7hgW0N25V8fDgj997lqCl6">
+      <base:Property id="KJmfDSmDhqwVeZ3_qlasKO" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="qUEde$9HZxGeU1EC7nE31L" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+     <uxc:Bind id="evrUaMg3y4oOtk06ZwX7fp" proxyName="Student" field="-~NodeID" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="0r5IT$850v7_FTxM3Uiny" name="IdentityID" cctsType="identifier" type="string">
+     <base:PropertyBag id="066OrpkR$hGp53Om723Pe3">
+      <base:Property id="5hBN_YWFK9Wegx2_yzreIJ" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="dYZA2RRjAiCam9uq64aTQG" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+    <uxc:DataField id="G00IlRTw5aHaB037zvIshO" name="Icon" type="string">
+     <base:PropertyBag id="4c5N28ggd3EcW3c9YtGx1J">
+      <base:Property id="FFNFkXkolH32XNYX0k803K" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="qDc397o2vC6Goq94is6XLC" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+    <uxc:DataField id="XHdcD39nSnvtqF8t2YikK7" name="IconSmall" type="string">
+     <base:PropertyBag id="gH4q4Me77N1St1xXX5054c">
+      <base:Property id="lrTon3rph3eAdf9h283XPi" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="0UE220r717hAci6pV8iACe" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+    <uxc:DataField id="CiuB5$fbaz31Pkq32_TVqB" name="IconLarge" type="string">
+     <base:PropertyBag id="LNXwVKF8tOEoKFA7pB3bK6">
+      <base:Property id="v2wv3uUh4HCQicCx5KOTaO" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="p557V9sGI67Pnq3qEY7I08" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+    <uxc:DataField id="BuTtz3ZfHdmfk3cDZW51PE" name="Description" type="string">
+     <base:PropertyBag id="DQwETKQBDyQx52K1tdk1B8">
+      <base:Property id="N1kld32xfpsDeI49snrGHM" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="FZxW$AES7E88FlWiC_dnSN" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+    <uxc:DataField id="6iV3MbRgFG0oyhwibquxCc" name="AdditionalDescription" type="string">
+     <base:PropertyBag id="7K4UP02PNVV0iRGi8i6487">
+      <base:Property id="Ly98Rpc7zHuhX3FyYuBvVR" name="USERCHANGEDNAME" value="True"/>
+      <base:Property id="yj22po08n43k05Vbv9pq71" name="ISFRAMEWORKFIELD" value="True"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+   </uxc:Structure>
+   <uxc:Structure id="lTHP1Q6bhaU$$49iEOZLa0" name="Student">
+    <base:PropertyBag id="L8VVW8xVQqYij71L25e37G">
+     <base:Property id="4RQDgq6974ITk$0TY98zem" name="BINDINGSTATUS" value="OK"/>
+     <base:Property id="7PHAcTCCqqMkE$d08kdL6W" name="USERCHANGEDNAME" value="False"/>
+    </base:PropertyBag>
+    <uxc:Bind id="4G81Zg8VaaAfnw28zG5B0G" proxyName="Student" field="Root" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    <uxc:DataField id="xoZ11pLQm0e9aRbhWUIWeQ" name="StudentID" type="string" cctsType="identifier" thingType="YA5SORQOY_SID1_TT">
+     <base:PropertyBag id="q5_BWbUPU0aWvg0RSK4zAg">
+      <base:Property id="6rly2oFfi0KTWYOOcFE8tQ" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="e6qP3fhTnkeSUAgFAfCiBw" name="UITEXTID" value="YA5SORQOY_4618FD84FE06E71A"/>
+      <base:Property id="I3PZqkIxgEqnCF8ysirkVQ" name="XFLD" value="Student ID"/>
+      <base:Property id="90q5KZUajkiDFiZxCQQTig" name="XCOL" value="Student ID"/>
+      <base:Property id="bWLVZujJvEqPIIAk5ywnkg" name="XTOL" value="Student ID"/>
+     </base:PropertyBag>
+     <uxc:Bind id="rjSI3V_ANUaFbyUzLMjyvQ" proxyName="Student" field="-~StudentID" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="L8W0e55OL06djHHGhZbUYA" name="RollNumber" type="string" cctsType="identifier">
+     <base:PropertyBag id="VsZCzWjL2kyqXsAqBzhkfw">
+      <base:Property id="D21gdpWISkiJcizVXaM6YA" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="ZUSXRpeKIEKQAwMRmfPhvQ" name="UITEXTID" value="YA5SORQOY_D7A53C075F5304FD"/>
+      <base:Property id="RE5Z6mfFq0GrD9HzBENbFw" name="XFLD" value="Roll No"/>
+      <base:Property id="2xTbqXSanUifSdOpdsdsiQ" name="XCOL" value="Roll No"/>
+      <base:Property id="JM9dmL049Eqv_bNSgf0IsQ" name="XTOL" value="Roll No"/>
+     </base:PropertyBag>
+     <uxc:Bind id="oIdpcPzdEUmqyo0u58spSw" proxyName="Student" field="-~RollNumber" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="DcFsGtPLBUWB9lIf_du9kw" name="StudentName" type="string" cctsType="name">
+     <base:PropertyBag id="4GHeEKtTLEib5fCExMiXnQ">
+      <base:Property id="EUu7l4lRCkqjGbQ_GKzYkA" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="ULYs9qxAQk_56gm1nQZ2Mg" name="UITEXTID" value="YA5SORQOY_8A4496FF548AA18B"/>
+      <base:Property id="U_vx2SVjKU6jZUm93ozv4A" name="XFLD" value="Student Name"/>
+      <base:Property id="ULyQVpzn40mTN_9Q6JrS_Q" name="XCOL" value="Student Name"/>
+      <base:Property id="rncpwS1cIEusoy6JaAL7BA" name="XTOL" value="Student Name"/>
+     </base:PropertyBag>
+     <uxc:Bind id="YNAiDoJIsUa8NggsLq24yw" proxyName="Student" field="-~StudentName" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="mqAnfqKrxUmzKHj2819Mww" name="Address" type="string" cctsType="name">
+     <base:PropertyBag id="u7DUDFlZ7kiRJli5QXqF7w">
+      <base:Property id="v_XbkwBo80iFdbKT05eyiA" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="2nJ6UvF8UUqZtBgSxe097Q" name="UITEXTID" value="YA5SORQOY_3ECCF456946FACEC"/>
+      <base:Property id="Cv0Lq39V3Eagkvh8a2_6Og" name="XFLD" value="Address"/>
+      <base:Property id="YyO5esiwKkWO3019yIRi5w" name="XCOL" value="Address"/>
+      <base:Property id="Wm4cH1d6i0CWQR80eAseJQ" name="XTOL" value="Address"/>
+     </base:PropertyBag>
+     <uxc:Bind id="D_1ixE8LrUuI2y9z1f29Sw" proxyName="Student" field="-~Address" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="K2D2JfP3PUaZ3vO740Km3A" name="Stream" type="string" cctsType="name">
+     <base:PropertyBag id="NTSwoWsXCEyA_UXq0pV0Mw">
+      <base:Property id="XeP7FE111k6gAZV8RjCA9A" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="OpoJw9JH90WsSmKmdHxHWw" name="UITEXTID" value="YA5SORQOY_63F9FF473118ABF9"/>
+      <base:Property id="JaQGqMH_I0qwg2pyMtI5Cg" name="XFLD" value="Stream"/>
+      <base:Property id="x6IWC4_bbEyNum4gn4pmgw" name="XCOL" value="Stream"/>
+      <base:Property id="vZiq2WvPAU_xBLNa0NjL0A" name="XTOL" value="Stream"/>
+     </base:PropertyBag>
+     <uxc:Bind id="8GcKPBfMOUSIcKoRfQq98g" proxyName="Student" field="-~Stream" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="BpnDgNbuOEaoQACNvZRUcA" name="Contact" type="string" cctsType="identifier">
+     <base:PropertyBag id="tSuRN6qNIkyq3AWXAlVdtw">
+      <base:Property id="iAX0AAL3yESJyNcTKtZHpQ" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="czs6CXXqAEOUwCBRl_wV2w" name="UITEXTID" value="YA5SORQOY_C370BADCEEB6E84E"/>
+      <base:Property id="4N_Dsr5UMEeskrcKvLdkXw" name="XFLD" value="Contact"/>
+      <base:Property id="36ptf2hH6ki1esttlU1jaQ" name="XCOL" value="Contact"/>
+      <base:Property id="FxwA6BBwckSFwT7MUC4gRQ" name="XTOL" value="Contact"/>
+     </base:PropertyBag>
+     <uxc:Bind id="On0rm31BpEu4yIXO69rkwQ" proxyName="Student" field="-~Contact" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="4JW8MgTxdk6q8hOgryatOg" name="total_marks" type="integer" cctsType="value">
+     <base:PropertyBag id="o0mVhqb4iUeBugsiDJHeNw">
+      <base:Property id="CyOtQAAqbk_HTOOxNSaSyA" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="KbxX7KkMrk2JzALHexs40w" name="UITEXTID" value="YA5SORQOY_C1858134AA6A3BBF"/>
+      <base:Property id="r6HiVS5xlEO4idrK6wI6PQ" name="XFLD" value="Total_Marks"/>
+      <base:Property id="WpgFRmLMZ0GtZoAyzhEMJw" name="XCOL" value="Total_Marks"/>
+      <base:Property id="V72m2eL61ECQxplMOsLiFA" name="XTOL" value="Total_Marks"/>
+     </base:PropertyBag>
+     <uxc:Bind id="nJVvUGbIG0ifFqyK1puN7Q" proxyName="Student" field="-~total_marks" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="a9320lcrhUG0rGn9q5oCpQ" name="avg_marks" type="integer" cctsType="value">
+     <base:PropertyBag id="jZkUAsuY60WV7652Xb9lvw">
+      <base:Property id="dmwuo9KjiEOoUNFv4AfGxQ" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="txgSTqOBT0iUanWppmgxgg" name="UITEXTID" value="YA5SORQOY_CE9A70E9A559EF28"/>
+      <base:Property id="fgd4AEB5_UGKtzKCmXXIBw" name="XFLD" value="Avg_marks"/>
+      <base:Property id="xvALtTmkBk2S9Ls1tzvdrg" name="XCOL" value="Avg_marks"/>
+      <base:Property id="sdCOcSAL6UWw8ASCyVRcrw" name="XTOL" value="Avg_marks"/>
+     </base:PropertyBag>
+     <uxc:Bind id="XuAkVVvPQ0e7Cf6OgYdYWQ" proxyName="Student" field="-~avg_marks" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+    <uxc:DataField id="pITz1GH14ZjnXbLz8f6HiE" name="NodeID" type="string">
+     <base:PropertyBag id="3PL$Ow4vA3VfnmrRTONZr6">
+      <base:Property id="ywMfC4eBzAEIkD3opF6yeC" name="BINDINGSTATUS" value="OK"/>
+      <base:Property id="72j6NwC79mSWzwRPJEcd1k" name="USERCHANGEDNAME" value="True"/>
+     </base:PropertyBag>
+     <uxc:Bind id="46WBbwzHdWwBhaaI_gkPIA" proxyName="Student" field="-~NodeID" esrNamespace="http://refsystems.sap.com/YA5SORQOY_"/>
+    </uxc:DataField>
+   </uxc:Structure>
+   <uxc:DataField id="hmzoBkgc$tZqas1XptKKUz" name="InportKey" type="string">
+    <base:PropertyBag id="jkgKp_Fb6UuIMSYlRcPcGs">
+     <base:Property id="CNSX64vJcNT7IFnNo_EolZ" name="BINDINGSTATUS" value="ToBind"/>
+    </base:PropertyBag>
+   </uxc:DataField>
+   <uxc:Structure id="OZ4_ODkvytv2sQ$BNb3uvF" name="UIState">
+    <base:PropertyBag id="e50z9Y899G4090z7GYbTc9">
+     <base:Property id="NA3J68J00vYwAMnGkJw4EK" name="BINDINGSTATUS" value="Internal"/>
+    </base:PropertyBag>
+    <uxc:DataField id="82eMzfZcGUS3oztMq2b0M4" name="ViewSwitchSelectedItem" type="string">
+     <base:PropertyBag id="1VV9M2D_ibbe_NRd0GMvVr">
+      <base:Property id="Q6QoKYwW150E08swmvP2N1" name="BINDINGSTATUS" value="Internal"/>
+     </base:PropertyBag>
+    </uxc:DataField>
+   </uxc:Structure>
+   <!--<uxc:DataField id="qAM5n6U3T9AVRn3OZb0B8L" name="@ErrorOccured" type="boolean">
+        <base:PropertyBag id="4TkwGr_G_gw4Km15xjzzTK">
+          <base:Property id="Ni2urLiIjO3x6d4uu1PLEc" name="BINDINGSTATUS" value="Internal" />
+        </base:PropertyBag>
+      </uxc:DataField>
+      <uxc:DataField id="JQPpONacYcqyD2fvl6MQ9m" name="@TransitionErrorOccurred" type="string">
+        <base:PropertyBag id="Mw8m2pLqynqXUpUPMCVO9i">
+          <base:Property id="IG8wmGKk3rm6UyoZWi3eqO" name="BINDINGSTATUS" value="Internal" />
+        </base:PropertyBag>
+      </uxc:DataField>-->
+  </uxc:DataModel>
+  <uxc:EventHandlers id="j3iM1cVY3vOycmX2kpmQGU">
+   <uxc:EventHandler id="CV9dOPatdk127vCdnQgTVG" name="OnSave">
+    <uxc:WindowAction id="4b5Jcu0nm9Co435k1D3sCY" name="SaveOperation" action="Save"/>
+   </uxc:EventHandler>
+   <uxc:EventHandler id="w4khF26lxSHLPznYgeuuQs" name="OnCancel">
+    <uxc:RestartClient id="6DRz4BIm2106C72fGRIDgD" name="CancelOperation"/>
+   </uxc:EventHandler>
+   <uxc:EventHandler id="SVmLeabjfKjwXxMPT3s8Dc" name="EditHandler">
+    <uxc:BoOperation id="VzMjWGSiR$G2hbgJWY0EOI" name="Operation" operation="Read">
+     <uxc:BoOperationParameter id="i5fJlOIj$PMDZqBYSgngiY" name="Key" bind="/Root/InportKey" type="keyNavigation"/>
+    </uxc:BoOperation>
+   </uxc:EventHandler>
+  </uxc:EventHandlers>
+  <uxc:Queries id="RDpYJlLSzJ6PZS8a9MmtH2"/>
+  <uxc:DefaultSets id="w2Q80WlXF9Lhj8Mi0p480z"/>
+ </uxc:Implementation>
+ <!--<uxc:Navigation id="f7WJ2OTbyhgMnIHL1LM3WF" />-->
+ <uxc:EmbeddedComponents id="ut311$23aZSjjroF4373d2">
+  <uxc:EmbeddedComponent id="gAdIf_vuuMvQv6FlPjBVZd" embedName="LatestFeeds_EC" targetComponentID="/SAP_BYD_APPLICATION_UI/Reuse/Feeds/LatestFeeds_EC.EC.uicomponent" parentDependency="no" newSession="true">
+   <!--<uxc:Parameter id="E3UhxHUhT37S7OyoxDrSij" name="MaxResults" constant="5">
+        <base:PropertyBag id="q_5uBEfVB9YrfU8D0uKB5Y">
+          <base:Property id="eeb5eVE2vT48blMTE7JXUz" name="ConfigParameterId" value="vcIZH4qnFqwEgPhCpRWn3G" />
+        </base:PropertyBag>
+      </uxc:Parameter>-->
+  </uxc:EmbeddedComponent>
+  <uxc:EmbeddedComponent id="x9Xp4spa4GfSnpvc1eJLY6" embedName="FeedsList_EC" targetComponentID="/SAP_BYD_APPLICATION_UI/Reuse/Feeds/FeedsList_EC.EC.uicomponent" parentDependency="no" newSession="true">
+    </uxc:EmbeddedComponent>
+ </uxc:EmbeddedComponents>
+ <uxc:RBAMData id="UATxtzdcEQ3JiNtkpcVx1E" accessCheckMode="PrivilegedExceptAccessControlledBusinessObjects">
+  <uxc:AccessControlledBusinessObject id="gD44PORFO1bDukyQxTywo7" BO="Student" BONS="http://refsystems.sap.com/YA5SORQOY_" unrestrictedAccess="true"/>
+ </uxc:RBAMData>
+ <Tags id="7UGpWxSINKU9cuGqT0IWHG">
+  <Tag id="vTW13GX7tKImeZV8IAa7hG" value="STD" attribute="DEVC">
+   <base:PropertyBag id="BNxF_QTLzqMmhbG73jQDam">
+    <base:Property name="ValueDescription" id="g7zpBuW2TKw2_ZyUMzbgkm" value="Desktop"/>
+   </base:PropertyBag>
+  </Tag>
+  <Tag id="fshOCmvdH4IJtWr5gFaFSm" value="TAB" attribute="DEVC">
+   <base:PropertyBag id="dyuCOBOCGqQewCnKvVhBmG">
+    <base:Property name="ValueDescription" id="dTJzE8WgY4oHqTcgxPn6vm" value="Tablet"/>
+   </base:PropertyBag>
+  </Tag>
+ </Tags>
+ <UXView id="BbSVKr6QTk1ZuqnSPusB6e" patternType="quickThingInspector">
+  <uxv:ThingHeaderRegion id="gg9tVIeDdgfmStCbVDFdac">
+   <uxv:Title id="ZZIRNxegKfjbPfOdNXds4D" textPoolId="6d78ba4a44ee4825b05ae0b8f3c8692b"/>
+   <uxv:CardControl id="MI7FVr2$arcHVfRd3juxpA" name="CardControl" displayMode="Standard">
+    <uxv:PrimaryText id="fWuYya2m452tt7DuQUxZSi" textPoolId="76fbb966af4e4d3286917a85952d50b9"/>
+    <uxv:SecondaryText id="Kp5NT4zCBa1kPoOAZR_1oe" textPoolId="ce0df2a204704609a26d6859b1987bfc"/>
+   </uxv:CardControl>
+   <uxv:ToolBar id="HaOwHoOFlrCyf9veGdehXe"/>
+   <uxv:ExtendedContentRegion id="MFWkLRyPaEBVEFpKGgAqgF" columns="1" rows="1">
+    <uxv:PaneContainer id="lUVTiZWklv$1Gs2BsJWzRt" column="0" row="0">
+     <uxv:FormPane id="ENrKgmUwtSmDHxou2ZDHwl" isCollapsible="true">
+      <base:PropertyBag id="72gY91rBaxcwBxjdJUlk_A">
+       <base:Property id="DykAUwjlb9WgOxhzzTYDZv" name="Name" value="FormPane"/>
+      </base:PropertyBag>
+      <uxv:SectionGroup id="DtXu2WmKMHAo2BgyekOgU9" column="0" row="0" showGroupName="true">
+       <base:PropertyBag id="LvsUe0GRjXHuXd8eozf9W9">
+        <base:Property id="wZVoM_tC$iZr0rQiopb2J4" name="Navigation" value=""/>
+       </base:PropertyBag>
+       <uxv:SectionGroupName id="pQQVGg8ur6vhJhZMfwLRke" extPoolId="XNzQs4Lsqun5Dov3r5tA9p"/>
+       <uxv:SectionGroupItem id="7fAuxAFZWEuDjkALia96BQ">
+        <base:PropertyBag id="CTETHTEia0OOl54RlgdOfQ">
+         <base:Property id="B2dIOP9SvEOUthgJO91JpA" name="Name" value="StudentID"/>
+        </base:PropertyBag>
+        <uxv:Label id="JkqCutas40y6N2ANrHi6mg" textPoolId="rAWYy834xkyLFUgS_MKyiA">
+         <base:PropertyBag id="0wXpmGFjJU2wG4AYUZI0GA">
+          <base:Property id="dZULL_9SyUilpPTrnQuNrA" name="Name" value="StudentID"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:Link id="HVUkA2NOKkaLd7Qxu1AnLw" name="StudentID" cctsType="identifier" headerType="PrimaryTitle">
+         <uxv:IdentifierCCTSConfig id="Xsappd0Sj0utunn02C_EeQ" interpretAsInteger="false"/>
+         <uxv:Text id="BirQrWIIz0CdM8eyrlUU9g" bindingExpression="/Root/Student/StudentID"/>
+         <uxv:AllowEdit id="6yD8GG23gkCTyDs1C6D96w" fallbackValue="false" fallbackValueType="boolean"/>
+        </uxv:Link>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="hAfq2Ydt2E2oIIExyx_2Ag">
+        <base:PropertyBag id="U5WpbePNikqhN3WZzFIZRQ">
+         <base:Property id="zOxXfQlLB0_vAyxAvr3KtQ" name="Name" value="RollNumber"/>
+        </base:PropertyBag>
+        <uxv:Label id="WZPZq6weHkmyRP61d0mIeg" textPoolId="mQe5fsVifke1Rs9xXuxIkQ">
+         <base:PropertyBag id="OYOdWd2SYUiB1S2kqAwmAA">
+          <base:Property id="VmGTUtTThk_rRuaQQdQPzw" name="Name" value="RollNumber"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="LA5lr60rDUC_L7ONylVNAg" name="RollNumber" cctsType="identifier">
+         <uxv:IdentifierCCTSConfig id="fm6ZmWMqbUKTUGZCXZWxIw" interpretAsInteger="false"/>
+         <uxv:Value id="05jZG38nyE_tlzBlrcCxSw" bindingExpression="/Root/Student/RollNumber">
+          <!-- <base:PropertyBag id="4_mbjLdxaUWtvmXyh9Y9uA">
+											<base:Property id="sQT94Vl4ske2xAqfJkEtUA" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="A462gE2aoUi30uv0vxA4rA">
+        <base:PropertyBag id="8yhzvxK1Y0_p4hbDMSTbRg">
+         <base:Property id="NR7UhmIwUUaL7Pq0uecF7w" name="Name" value="StudentName"/>
+        </base:PropertyBag>
+        <uxv:Label id="NZc8mZEsQE6Rz_YJXjG88w" textPoolId="6gmB_z8URkGxS48TobqEYg">
+         <base:PropertyBag id="AngzT7V1KkK9LwmGZ6_kCQ">
+          <base:Property id="8XyHQw_L402El963QEPxGg" name="Name" value="StudentName"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="pUg61P9rLk29fT9ZO1_WxQ" name="StudentName" cctsType="name">
+         <uxv:Value id="wJdFQW59TkCNSRKOe7Zzpg" bindingExpression="/Root/Student/StudentName">
+          <!-- <base:PropertyBag id="9VXs6UGWYki5kDQxsejtkg">
+											<base:Property id="G1nPs4Nenk611wx5L80SoQ" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="1MpQeB8nHEWrqW8Ij0kwKg">
+        <base:PropertyBag id="fEU_KvI7VUqiXCsQRWaRDQ">
+         <base:Property id="NofH7KXHRkSTiwFvVOi8AA" name="Name" value="Address"/>
+        </base:PropertyBag>
+        <uxv:Label id="gAzggDmtJkKbB0Gt6YQdkw" textPoolId="AkIJIgopjEubuLKODTAyIw">
+         <base:PropertyBag id="U4tPfx8w_Uudoe8k5od34Q">
+          <base:Property id="pLB4rZi0F0K2qMLDm1iJGQ" name="Name" value="Address"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="Am8AoJW6hkOM0MALVJAQ8A" name="Address" cctsType="name">
+         <uxv:Value id="fFKFQCL69EKNym6VLHTZ5w" bindingExpression="/Root/Student/Address">
+          <!-- <base:PropertyBag id="sLuOnnAdwkuJjb_IXGkodg">
+											<base:Property id="vLAA3B07qke6Y76tBL0HxA" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="APAFZKjIv0WbS7wEAKGLwQ">
+        <base:PropertyBag id="JvZ1UCvegE2Wiuv6AohtuA">
+         <base:Property id="LyhjtdZtREO2jtRDiIgt_g" name="Name" value="Stream"/>
+        </base:PropertyBag>
+        <uxv:Label id="kJ_obaAAikKmTtTJkWhVwA" textPoolId="AO5zRy1wqUmWKi7ihDsrKw">
+         <base:PropertyBag id="iOnQfuJTVkm_MrnvcjpvDA">
+          <base:Property id="cbH8eFjgCkmqbwHTns2OtA" name="Name" value="Stream"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="p9mIUgOdHkGGbbcLWtK2iw" name="Stream" cctsType="name">
+         <uxv:Value id="iZqIR4GBJ0SwGOAaA3YtAQ" bindingExpression="/Root/Student/Stream">
+          <!-- <base:PropertyBag id="oGPMyIe79U6_uoiuYw7NiQ">
+											<base:Property id="YkgHPrhcwUGjhs9CSfL3Ag" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="9jbbQn1550eiKG58tW2W4w">
+        <base:PropertyBag id="cjTBY8BZOkGUZru0gxrBuw">
+         <base:Property id="jOrVyThX2kqLDbUkH8MPUw" name="Name" value="Contact"/>
+        </base:PropertyBag>
+        <uxv:Label id="7A6Czgwsh0SC9CW6hp8QBA" textPoolId="l38Rf6LBA0KpaOZi9EC14A">
+         <base:PropertyBag id="2OJbF8gv1UGNExAfxlfXyg">
+          <base:Property id="JRsa9NViuEWYj7S2w7zxrQ" name="Name" value="Contact"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="FHf_yA0p0UGPFShAlf6qfw" name="Contact" cctsType="identifier">
+         <uxv:IdentifierCCTSConfig id="IRo6xL9JM0SCa8axxLxTyg" interpretAsInteger="false"/>
+         <uxv:Value id="kpDPNJVPckeZTCQykpAIew" bindingExpression="/Root/Student/Contact">
+          <!-- <base:PropertyBag id="ADKUY2QVh0Oe9CUbXoFONg">
+											<base:Property id="xlupT9cXwkSMgfuCMm69Aw" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="0ysKKoeL2UOO6zDIuAmaxA">
+        <base:PropertyBag id="O60HADgVnUmQhw17KA9Alw">
+         <base:Property id="7bq0oigUokeqAvDQCAj6yg" name="Name" value="total_marks"/>
+        </base:PropertyBag>
+        <uxv:Label id="sy7lhceA3UaOTZjXpGk5NQ" textPoolId="mIN6i55_rkinXrvyjEqiXA">
+         <base:PropertyBag id="OVqxIIm9FEGiwsRdgtAlGQ">
+          <base:Property id="YF75x5XuQUyfOzsQe_AwSg" name="Name" value="total_marks"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="xb9xAhmZwkqPulTIuGxdCg" name="total_marks" cctsType="value">
+         <uxv:Value id="M5WgvSOaK0aIz0YpfxQxMQ" bindingExpression="/Root/Student/total_marks">
+          <!-- <base:PropertyBag id="47Mosnn2qkCZRyihihH7Gg">
+											<base:Property id="Bq52y7EfkEix8oYBzHPArA" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+       <uxv:SectionGroupItem id="rR5seXXeTEOi_AVG9o2qiw">
+        <base:PropertyBag id="BrDnp1A5u0uVDO6UULy7mA">
+         <base:Property id="wNUdEiP29kqnZM_fl67m_A" name="Name" value="avg_marks"/>
+        </base:PropertyBag>
+        <uxv:Label id="GQ8fM2Y2dEy7y8eryj5ATQ" textPoolId="Xfsnu9Yd6EKZbtujbUPouQ">
+         <base:PropertyBag id="UauLJJz9lUmMzyKAAEyBQQ">
+          <base:Property id="iL86pH8gLkiqFhTLTUoArg" name="Name" value="avg_marks"/>
+         </base:PropertyBag>
+        </uxv:Label>
+        <uxv:InputField id="7sXx51FtnkmdrAnsEvS0XQ" name="avg_marks" cctsType="value">
+         <uxv:Value id="osUOjblsxE_N8p5LsypvRQ" bindingExpression="/Root/Student/avg_marks">
+          <!-- <base:PropertyBag id="2EWd_J0XnEmLXAFJQUrwjg">
+											<base:Property id="7Ac70c7zTEyNx0MOsvhQsQ" name="Name" value="" />
+										</base:PropertyBag> -->
+         </uxv:Value>
+        </uxv:InputField>
+       </uxv:SectionGroupItem>
+      </uxv:SectionGroup>
+     </uxv:FormPane>
+    </uxv:PaneContainer>
+   </uxv:ExtendedContentRegion>
+  </uxv:ThingHeaderRegion>
+  <uxv:ContextualNavigationRegion id="jjqc6ERjqkapfpkBhfJwTg">
+   <uxv:ViewSwitchNavigation id="3kOLzvtzZESHgPdeGCrbFw">
+    <uxv:NavigationItem id="S5okeE8qlkuPa4saIfQCBQ" navigationItemId="NavigationItem">
+     <base:PropertyBag id="ZHXru5inkECzzNkGf0Msxg">
+      <base:Property id="1cKgLWqbSkihAJSTynYIAQ" name="Name" value="NavigationItem"/>
+     </base:PropertyBag>
+     <uxv:Title id="ip5KBDjQGkWj8TXBRqu77Q" textPoolId="1c6dbd827ce248b4992fac68439bcf41"/>
+    </uxv:NavigationItem>
+    <uxv:SelectedNavigationItemId id="GK7iZWA9AUW4ynmJxRSBeg" bindingExpression="/Root/UIState1/ViewSwitchSelectedItem"/>
+    <!--<uxv:StableAnchor type="ViewSwitchNavigationAnchor" xrepPath="" release="">
+          <TargetFile xmlns="http://www.sap.com/a1s/cd/oberon/uimodelchange-1.0" />
+        </uxv:StableAnchor>-->
+   </uxv:ViewSwitchNavigation>
+  </uxv:ContextualNavigationRegion>
+  <uxv:ViewContainerRegion id="i8ByrHtHSf07geR2d_CFOo">
+   <uxv:View id="8PoFdrvgb72k9$GK8aqDFk" columns="1" rows="4" navigationItemId="NavigationItem">
+      </uxv:View>
+   <uxv:View id="OMkeU$1RBJvaZOhM0zJlMa" columns="1" rows="1" navigationItemId="NavigationItem1">
+      </uxv:View>
+  </uxv:ViewContainerRegion>
+ </UXView>
+ <TextPool>
+  <base:TextBlock language="EN" masterLanguage="true" currentLanguage="true">
+   <base:TextPoolEntry id="7qiyGtLuX0KcK_8i7EKmew" textUuid="6d78ba4a44ee4825b05ae0b8f3c8692b" text="Student" textCategory="XTIT"/>
+   <base:TextPoolEntry id="qqwf2z_9nUSYQBZgb0UYKg" textUuid="76fbb966af4e4d3286917a85952d50b9" text="Primary Text"/>
+   <base:TextPoolEntry id="1xTsns1TvUel8Z7M6Al_6g" textUuid="ce0df2a204704609a26d6859b1987bfc" text="Secondary Text"/>
+   <base:TextPoolEntry id="U8m336j6GEKUhj8r5WgAxQ" textUuid="1c6dbd827ce248b4992fac68439bcf41" text="Summary"/>
+   <base:TextPoolEntry id="KEYrp44lAEKA78oHKYfcSA" textUuid="rAWYy834xkyLFUgS_MKyiA" text="Student ID" esrTextId="YA5SORQOY_4618FD84FE06E71A" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="ABbw1ypVq0WaqGVhpjdV3w" textUuid="mQe5fsVifke1Rs9xXuxIkQ" text="Roll No" esrTextId="YA5SORQOY_D7A53C075F5304FD" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="wAJ0y3cNz0GT_nja_R9tqQ" textUuid="6gmB_z8URkGxS48TobqEYg" text="Student Name" esrTextId="YA5SORQOY_8A4496FF548AA18B" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="vWJekAd2C0equCDoB9c9ow" textUuid="AkIJIgopjEubuLKODTAyIw" text="Address" esrTextId="YA5SORQOY_3ECCF456946FACEC" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="dooTZLrOW0SHd_bABKOzbg" textUuid="AO5zRy1wqUmWKi7ihDsrKw" text="Stream" esrTextId="YA5SORQOY_63F9FF473118ABF9" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="Xgaoe_VPU0aJ2DQ78AE9HA" textUuid="l38Rf6LBA0KpaOZi9EC14A" text="Contact" esrTextId="YA5SORQOY_C370BADCEEB6E84E" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="ahBr1AQHSE2ZmexA7ZVM6w" textUuid="mIN6i55_rkinXrvyjEqiXA" text="Total_Marks" esrTextId="YA5SORQOY_C1858134AA6A3BBF" esrTextCategory="XFLD" textCategory="XFLD"/>
+   <base:TextPoolEntry id="SkeDQYUqYUG522hiMVOgUA" textUuid="Xfsnu9Yd6EKZbtujbUPouQ" text="Avg_marks" esrTextId="YA5SORQOY_CE9A70E9A559EF28" esrTextCategory="XFLD" textCategory="XFLD"/>
+  </base:TextBlock>
+ </TextPool>
+ <enableViewEdit id="h3lG_kLvxV3Ic$Q4XH75iR" fallbackValueType="boolean" fallbackValue="true"/>
+</UXComponent>
