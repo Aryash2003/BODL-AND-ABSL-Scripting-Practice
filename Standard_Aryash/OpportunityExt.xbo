@@ -1,0 +1,46 @@
+﻿import AP.Common.GDT;
+import AP.CRM.Global;
+// GDT Yani Global DataTypes
+[Extension] businessobject AP.CRM.Global:Opportunity {
+
+ [Label("Aadhar Number")] element Aadhar_Number : ID;
+ 
+        // You must activate this business object before you can access the extension fields
+        // or messages in script files, forms, and screens.
+
+    
+   		node InstalledObject {
+   	    } 
+    
+   		node Item {
+   	   
+      		node ItemRevenuePlanReporting {
+      	    } 
+       
+      		node ItemQuantityPlanReporting {
+      	    } 
+
+        } 
+    
+   		node Party {
+   	   
+      		node PartyContactParty {
+      	    } 
+       
+      		node CompetitorProduct {
+      	    } 
+
+        } 
+    
+   		node RevenuePlanHeader {
+   	   
+      		node RevenuePlanReporting {
+      	    } 
+
+        } 
+    
+   		node ItemProposal {
+   	    } 
+     
+  
+}

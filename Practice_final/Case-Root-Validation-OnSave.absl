@@ -1,0 +1,12 @@
+﻿import ABSL;
+import AP.Common.GDT;
+var errorMessages = "";
+
+//if (this.DueDate.IsInitial()) {
+   //
+///}
+if(this.DueDate.IsInitial()){
+	raise XYZ.Create("W"); //warning 
+}else{
+	return true;
+}

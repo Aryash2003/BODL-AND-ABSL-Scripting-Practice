@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sadl:definition xmlns:ass="http://sap.com/sap.nw.f.sadl/association" date="20260124" time="180356" uuid="7DD6E2024D1143A089DCB5764AE55643" xmlns:sadl="http://sap.com/sap.nw.f.sadl">
+  <sadl:conversions>
+    <sadl:conversion type="ALPHA" />
+  </sadl:conversions>
+  <sadl:modes>
+    <sadl:mode type="FSI" />
+  </sadl:modes>
+  <sadl:dataSource name="DS" binding="YA5SORQOY_CASEFEA9CB7289A08C2D/ass:ROOT4F903855210031B0" type="BusinessObjectNode" d2p1:mdrsBinding="Case.Root" xmlns:d2p1="http://sap.com/xi/AP/PDI" />
+  <sadl:resultSet>
+    <sadl:structure name="YA5SORQOY_CASEFEA9CB7289A08C2D" dataSource="DS" d3p1:mdrsName="Case.Root" xmlns:d3p1="http://sap.com/xi/AP/PDI">
+      <sadl:attribute name="CASEIDROOT9632DBE541DB9816" binding="CASEIDC8682CD8A2BE294B" d3p1:mdrsName="CaseID" />
+      <sadl:attribute name="TITLEROOTF44C37B41C2CAE68" binding="TITLEAB402120A74E83E9" d3p1:mdrsName="Title" />
+      <sadl:attribute name="DESCRIONROOT074617AAB6508048" binding="DESCRIPTIONCA703A683EA9E244" d3p1:mdrsName="Description" />
+      <sadl:attribute name="CASETYPEROOTE709A01F00E4E970" binding="CASETYPED8E6406CD43248EA" d3p1:mdrsName="CaseType" />
+      <sadl:attribute name="PRIORITYROOTA3BBBAEC369E5D37" binding="PRIORITYAD52107CC0385C5A" d3p1:mdrsName="Priority" />
+      <sadl:attribute name="STATUSROOT017B916C6B4B70F8" binding="STATUS34D1F8B638EC376B" d3p1:mdrsName="Status" />
+      <sadl:attribute name="CREATEONROOT3517F56DD403F8CC" binding="CREATEDON3AA8885761080E3D" d3p1:mdrsName="CreatedOn" />
+      <sadl:attribute name="DUEDATEROOT14E7A914FC96651C" binding="DUEDATE4C7B4F0664A55517" d3p1:mdrsName="DueDate" />
+      <sadl:attribute name="CLOSEDONROOTC03D7A5A63D750CF" binding="CLOSEDON3A80AAD8E40B4D83" d3p1:mdrsName="ClosedOn" />
+      <sadl:attribute name="OUTCONEROOT0EA8F66780C3B553" binding="OUTCONE92DBB0475D4827E0" d3p1:mdrsName="Outcone" />
+      <sadl:attribute name="ASSIGNESROOTBCEB252CB14E0DA8" binding="ASSIGNRESDAF3ED7496C1E1F3" d3p1:mdrsName="AssignRes" />
+    </sadl:structure>
+  </sadl:resultSet>
+</sadl:definition>

@@ -1,0 +1,65 @@
+﻿import AP.Common.GDT as apCommonGDT;
+
+businessobject Case raises XYZ{
+    message XYZ text "Please maintain Due Date as it is a critical information";
+    /* ========= IDENTIFICATION ========= */
+    [Label("Case ID")] 
+    [AlternativeKey] 
+    element CaseID : ID;
+
+    [Label("Title")]
+    element Title : LANGUAGEINDEPENDENT_ENCRYPTED_MEDIUM_Name;
+
+    [Label("Description")]
+    element Description : LANGUAGEINDEPENDENT_ENCRYPTED_LONG_Name;
+
+    /* ========= CLASSIFICATION ========= */
+    [Label("Case Type")]
+    element CaseType : CaseTypeCode;
+
+    [Label("Priority")]
+    element Priority : PriorityCode;
+
+    /* ========= STATUS & LIFECYCLE ========= */
+    [Label("Status")]
+    element Status : CaseStatusCode;
+
+    [Label("Created On")]
+    element CreatedOn : Date;
+
+    [Label("Due Date")]
+    element DueDate : Date;
+
+    [Label("Closed On")]
+    element ClosedOn : Date;
+
+    [Label("Outcome")]
+    element Outcone : OutcomeCode;
+
+    /* Creating query Data forms to load data in them */
+
+    [Label("Assign_data")] element AssignRes : LANGUAGEINDEPENDENT_LONG_Description;
+    /* ========= ACTIONS ========= */
+    action Assign;
+    action Escalate;
+    action Close;
+    action Reopen;
+    node CaseTeam [1,n] {
+
+        [Label("Team ID")]
+        element TeamID : OrganisationalCentreID;
+
+        [Label("Team Role")]
+        element TeamRole_Description : LANGUAGEINDEPENDENT_LONG_Description;
+
+        [Label("Primary Team")]
+        element IsPrimary : Indicator;
+
+        [Label("Assigned On")]
+        element AssignedOn : Date;
+
+        [Label("Assigned By")]
+        element AssignedBy : EmployeeID;
+    }
+
+}

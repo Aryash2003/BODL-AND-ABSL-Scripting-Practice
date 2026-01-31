@@ -1,0 +1,388 @@
+<?xml version="1.0"?>
+
+
+
+	
+
+
+		
+<UXComponent xmlns:base="http://www.sap.com/a1s/cd/oberon/base-1.0" xmlns:uxv="http://www.sap.com/a1s/cd/oberon/uxview-1.0" xmlns:uxc="http://www.sap.com/a1s/cd/oberon/uxcontroller-1.0" id="hNtcil5sRK2JUiJJ5ZFbTm" enableBackendOperationsClubbing="true" name="ARYSalesInfo_OIF" AuthorizationClassificationCode="Application"
+  useUIController="true" taskRegionDisabled="true" helpId="fe4699fa-af75-47bc-b8de-31a41e415177" designtimeVersion="5.20.0.7" modelVersion="1.0" xmlns="http://www.sap.com/a1s/cd/oberon/uxcomponent-1.0">
+  <uxc:Interface id="R0Y9OjxAJKsRqJPyEWlPmm">
+
+	    	<uxc:InPorts id="r4hHUhJu_q6Yygo0UOLU60">
+  				<uxc:InPort id="Jk2mrd1YY4IdNss9yxgDNW" name="OBN_View_All_Inport" portTypeReference="To_ARYSalesInfo_viewAll" portTypePackage="/YA5SORQOY_MAIN/SRC/CUSTOM_OBJECT/ARYSalesInfo_PTP.PTP.uicomponent" onFire="ViewAllHandler" navBO="ARYSalesInfo" navBONS="http://refsystems.sap.com/YA5SORQOY_" navBONode="Root" navOperation="To_ARYSalesInfo_viewAll">
+  					<uxc:Parameter id="ZHshY0yjeaAHoFfEENwAG0" name="Parameter0" bind="/Root/OBN_NAV_KEY" /> 
+ 	 			</uxc:InPort>
+  		</uxc:InPorts>
+    
+    <uxc:Configuration id="SSuRNNHmS4YLM1k6mApamW" /> 
+  </uxc:Interface>	
+				
+  <uxc:Implementation id="fAywusND4qgSN5VYycGl6W">
+     <uxc:DataModel id="rsIxymr7sqYPfvEumF$aIm" name="Root" designtimeMainBOProxyName="ARYSalesInfo" designtimeMainBOEsrNamespace="http://refsystems.sap.com/YA5SORQOY_" >  
+       <base:PropertyBag id="sknewXtbvaoQKFYkMhOXwG">
+          <base:Property id="qh7Nb$1ed4YbIS38wTfTSm" name="BINDINGSTATUS" value="OK" />
+       </base:PropertyBag>
+   	   <uxc:Bind id="pkrsKBFfd4onh0GqIBbNQG" proxyName="ARYSalesInfo" field="Root" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+      <uxc:DataField id="s$rkJE$6cKAlLuj8_khpGG" name="@ErrorOccured" type="boolean">
+        <base:PropertyBag id="3jIl4VSOvac8cOFXCo9pDG">
+          <base:Property id="OOSl5oaJ4aATwOu7272rtG" name="BINDINGSTATUS" value="Internal" />
+          <base:Property id="NnpCPMAFsaYhzqi2yY6l0m" name="USERCHANGEDNAME" value="True" />
+        </base:PropertyBag>
+      </uxc:DataField>
+      <uxc:Structure id="JRTGjEiltqYiRB62F9oXZW" name="UIState">
+        <base:PropertyBag id="7$Yw15WmP4koSY8yTOhF0G">
+          <base:Property id="jJiXLJ7HwKk_3NAh4WQ$VG" name="BINDINGSTATUS" value="Internal" />
+          <base:Property id="pgOMJpX9vaok6cQTTEIFVW" name="USERCHANGEDNAME" value="True" />
+        </base:PropertyBag>
+        <uxc:DataField id="u0OE1YOgYasct6govafi20" name="ViewSwitchSelectedItem" type="string">
+          <base:PropertyBag id="fhLU2LnVWa2Yo2JomZ$eWm">
+            <base:Property id="osXB64Pbb4oYHi5tfU$Cem" name="BINDINGSTATUS" value="Internal" />
+            <base:Property id="$EfWSaIs5Kk95wL6QteCMm" name="USERCHANGEDNAME" value="True" />
+          </base:PropertyBag>
+        </uxc:DataField>
+      </uxc:Structure>
+      <uxc:Structure id="lTHP1Q6bhaU$$49iEOZLa0" name="ARYSalesInfo">
+         <base:PropertyBag id="L8VVW8xVQqYij71L25e37G">
+           <base:Property id="4RQDgq6974ITk$0TY98zem" name="BINDINGSTATUS" value="OK" />
+           <base:Property id="7PHAcTCCqqMkE$d08kdL6W" name="USERCHANGEDNAME" value="False" />
+         </base:PropertyBag>
+         <uxc:Bind id="4G81Zg8VaaAfnw28zG5B0G" proxyName="ARYSalesInfo" field="Root" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+         				<uxc:DataField id="DDfOnc_vP0GjJawC_i6KYA" name="salesOrderID" type="string" cctsType="identifier">
+							<base:PropertyBag id="QxJaO8NgwE_OEuF8uXCciA">
+					<base:Property id="e2FPb4MDSkSyoGHAwBuLxQ" name="BINDINGSTATUS" value="OK" />
+					<base:Property id="JO0UbH5fNUmnkYl7ebh38Q" name="UITEXTID" value= "YA5SORQOY_855060D82286585C" />
+					<base:Property id="VJC8zFo5xEGhJjUPAX8HiQ" name="XFLD" value="Sale Order ID" />
+					<base:Property id="HO9IYD1S7ESDeO3jcnnSfw" name="XCOL" value="Sale Order ID" />
+					<base:Property id="mdZb2rAlKkydRWU2pDOAuA" name="XTOL" value="Sale Order ID" />
+					</base:PropertyBag>
+					
+					<uxc:Bind id="A1JPR6vtGk2lzAzL5Pctdw" proxyName="ARYSalesInfo" field="-~salesOrderID" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+				</uxc:DataField>
+								<uxc:DataField id="0abXAYh70UqyLDVu9hQ6rg" name="salesOrderDesc" type="string" cctsType="description">
+							<base:PropertyBag id="5NnZM0f_OkGS6Vv4Hjn3GA">
+					<base:Property id="TuptoHxxTUW4MVrWVG_i6A" name="BINDINGSTATUS" value="OK" />
+					<base:Property id="PwdR1lSgAkeJ_hPblfWHeg" name="UITEXTID" value= "YA5SORQOY_F8A3E13078EE854E" />
+					<base:Property id="w3BFLPioBU65SJMw5djUaQ" name="XFLD" value="Sale Order Description" />
+					<base:Property id="0LJUPAZgJkm6MaCphL2c9w" name="XCOL" value="Sale Order Description" />
+					<base:Property id="qa26LsMjfUqHzhGedB_f7Q" name="XTOL" value="Sale Order Description" />
+					</base:PropertyBag>
+					
+					<uxc:Bind id="o6PpV3gVZkqOkzATo1JObg" proxyName="ARYSalesInfo" field="-~salesOrderDesc" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+				</uxc:DataField>
+								<uxc:DataField id="IWIrM5tPNkGqleHABqpvcA" name="SalesOrderDate" type="date" cctsType="date">
+							<base:PropertyBag id="3tcDHDZb6kGnsLUnxoT_bQ">
+					<base:Property id="yqHYR2C1Ak22BfTzyOcWMQ" name="BINDINGSTATUS" value="OK" />
+					<base:Property id="7csehZeIaEastuqtPwKefg" name="UITEXTID" value= "YA5SORQOY_C4D436E33F5B9AF0" />
+					<base:Property id="8VOeOhrTn0CuitN01fHd4Q" name="XFLD" value="Sale Order Date" />
+					<base:Property id="OPBLbIYLzUmjqY6Ir14X0w" name="XCOL" value="Sale Order Date" />
+					<base:Property id="0Ubs7IpCJU6Ixhd9eOhwjA" name="XTOL" value="Sale Order Date" />
+					</base:PropertyBag>
+					
+					<uxc:Bind id="DRlpNvW3KU_218JG2cfSXg" proxyName="ARYSalesInfo" field="-~SalesOrderDate" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+				</uxc:DataField>
+								<uxc:DataField id="FAflhaaLWEOXAcdnGHLaPw" name="CustomerID" type="string" cctsType="identifier">
+							<base:PropertyBag id="fOZeVrfrm0ueMVMNSr4GxA">
+					<base:Property id="kzydIpxi9kyfqLzMaxa7YQ" name="BINDINGSTATUS" value="OK" />
+					<base:Property id="7Di5KNjbWECfjaARbylB9g" name="UITEXTID" value= "YA5SORQOY_5BBD46EFC907B988" />
+					<base:Property id="KJPIR1oWDE_ibe7gl3Yvlg" name="XFLD" value="Customer ID" />
+					<base:Property id="l_3FCKB0CkSdtzS6k_uyqg" name="XCOL" value="Customer ID" />
+					<base:Property id="ycmvAfUAxUqNB5VjmbKhIA" name="XTOL" value="Customer ID" />
+					</base:PropertyBag>
+					
+					<uxc:Bind id="YuTF6KhXREOPdtYBdHiwig" proxyName="ARYSalesInfo" field="-~CustomerID" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+				</uxc:DataField>
+								<uxc:DataField id="uVm7JFLPnU6xw82Qll1B4g" name="CustomerName" type="string" cctsType="description">
+							<base:PropertyBag id="TEBocLwNY0eK9uUYhhdizg">
+					<base:Property id="EfmQx5BOjUOepS5PVZfeJQ" name="BINDINGSTATUS" value="OK" />
+					<base:Property id="A2ftGdZwC0__InGpZw86ZA" name="UITEXTID" value= "YA5SORQOY_ED9330E293E35E0C" />
+					<base:Property id="MMNeXdlyHUGKcK2P4qLjnw" name="XFLD" value="Customer Name" />
+					<base:Property id="IqCHv1X5LEiqcxH48swA3Q" name="XCOL" value="Customer Name" />
+					<base:Property id="C7tvF2IcFUOOJzDrHAcE1A" name="XTOL" value="Customer Name" />
+					</base:PropertyBag>
+					
+					<uxc:Bind id="3gQwAn5DAE_MOJhmJydIlg" proxyName="ARYSalesInfo" field="-~CustomerName" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+				</uxc:DataField>
+							<uxc:Structure id="_ka3DcgULEmTAbmQi_wECA" name="SalesOrderPrice" cctsType="none">
+										<base:PropertyBag id="VDTF6hVneEydv_gyqT2sLQ">
+					<base:Property id="AdQlQscAFkCA4PI8top3fw" name="BINDINGSTATUS" value="OK" />
+					<base:Property id="DoW3eL1BukeLvgJGAUQBpg" name="UITEXTID" value= "YA5SORQOY_26DAAA057161B97A" />
+					<base:Property id="h08kLVgyE0qTQ5TOQxOMZA" name="XFLD" value="Total Sale Order Price" />
+					<base:Property id="IBo5hH1TvEGyUyj3NpTDvA" name="XCOL" value="Total Sale Order Price" />
+					<base:Property id="aODBzVRtNU_Uy4TFnaWOEg" name="XTOL" value="Total Sale Order Price" />
+					</base:PropertyBag>
+						<uxc:Bind id="hAX_lsY2DUmkD6AOm8MXeQ" proxyName="ARYSalesInfo" field="-~SalesOrderPrice" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+									<uxc:DataField id="9slZlMIEEkOsG59V4QVU0w" name="content" type="float" cctsType="amount">
+								<base:PropertyBag id="pvojedbQ3U6FkYMoQhX1dQ">
+						<base:Property id="tP1oYqOqYk2mXrgpb6njsg" name="BINDINGSTATUS" value="OK" />
+						<base:Property id="QRK2LhlHyEGR8oF8LURHsQ" name="UITEXTID" value= "YA5SORQOY_26DAAA057161B97A" />
+						<base:Property id="l62gzOd_HUKKduMJTm1InA" name="XFLD" value="Total Sale Order Price" />
+						<base:Property id="t2Dd9ArBl0uUkH86kYhM4A" name="XCOL" value="Total Sale Order Price" />
+						<base:Property id="XFjthjNTG0edsF4AZwUJ3w" name="XTOL" value="Total Sale Order Price" />
+						</base:PropertyBag>
+						
+						<uxc:Bind id="WGYFnCzJA0O1h0z5euKKgA" proxyName="ARYSalesInfo" field="-~content" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+					</uxc:DataField>
+									<uxc:DataField id="QPSyUM_XJU_IXFpyuBwFEA" name="currencyCode" type="string" cctsType="code">
+								<base:PropertyBag id="LaEJbe_ev0mOYeC7OFporQ">
+						<base:Property id="nO1pFutyPUKPqAEBNwgCtA" name="BINDINGSTATUS" value="OK" />
+						<base:Property id="injXFbryG0i2QKS2vAJalA" name="UITEXTID" value="" />
+						<base:Property id="zY0etQWyikWlQyQVGfdA6w" name="XFLD" value="" />
+						<base:Property id="AUJOYu_tu0Sqgu1O9Q0WUw" name="XCOL" value="" />
+						<base:Property id="RPIWA0alB0mqZYzJh2qcaQ" name="XTOL" value="" />
+						</base:PropertyBag>
+						
+						<uxc:Bind id="QK2MXPl240WbnjJvmtki2A" proxyName="ARYSalesInfo" field="-~currencyCode" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+						<uxc:Codelist id="WPYvFYirP0KeMp38gmfBig" type="static" typeName="CurrencyCode" esrNamespace="http://sap.com/xi/BASIS/Global" />
+					</uxc:DataField>
+				</uxc:Structure>
+
+         <uxc:DataField id="Ui_5WLuOJq2nAwhJNFr5cm" name="NodeID" type="string">
+           <base:PropertyBag id="WdWWAoo3WaMRItkXql1raW">
+             <base:Property id="a5MX93C2iq6R$L3h4Xagrm" name="BINDINGSTATUS" value="OK" />
+             <base:Property id="1MfCUnAYXqkaLi7B9G4NGm" name="USERCHANGEDNAME" value="True" />
+           </base:PropertyBag>
+           <uxc:Bind id="evrUaMg3y4oOtk06ZwX7fm" proxyName="ARYSalesInfo" field="-~NodeID" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" />
+         </uxc:DataField>
+       </uxc:Structure>
+       <uxc:DataField id="rRcGGwTplK6ukdAknhP2a0" name="OBN_NAV_KEY" type="string">
+         <base:PropertyBag id="0eFpsQd9SaYTE8GEOiTU9m">
+           <base:Property id="XJP8DdF4qKAnrHJOxWsk_0" name="BINDINGSTATUS" value="ToBind" />
+           <base:Property id="VvpulYI0r4oZuSukMdtn6m" name="USERCHANGEDNAME" value="True" />
+         </base:PropertyBag>
+       </uxc:DataField>
+         <uxc:Structure id="uswqsUWT9KgmvWqHfoW1dG" name="$System">
+           <base:PropertyBag id="Q_B8wsIKGqUlHAUWUk69jW">
+             <base:Property id="OlLKCzNu4agptHRHxsIB2G" name="BINDINGSTATUS" value="Internal" />
+           </base:PropertyBag>
+           <uxc:DataField id="4BtZf3qnDqUD3kcFlwe1am" name="SessionUrl" type="string">
+             <base:PropertyBag id="GrJWgcQh9aowC8VvYXdxDG">
+               <base:Property id="7br86fQ6FKcdG8ruzb4gR0" name="BINDINGSTATUS" value="Internal" />
+             </base:PropertyBag>
+           </uxc:DataField>
+           <uxc:DataField id="ARIkgJXkK4ckcD$4juWrDW" name="Saved" type="boolean">
+             <base:PropertyBag id="CeESKQCZ$qIdtdujMUCXkG">
+               <base:Property id="cuTg5Ty_JKcp9YuKkf1LiG" name="BINDINGSTATUS" value="Internal" />
+             </base:PropertyBag>
+           </uxc:DataField>
+           <uxc:DataField id="JN$UpF71cqQPuWE3zRFX5G" name="IsPersistent" type="boolean">
+             <base:PropertyBag id="5Jq8XAmoc4otNSCq9O4V6m">
+               <base:Property id="Yb40q_nY4qkIuTZByosdmG" name="BINDINGSTATUS" value="Internal" />
+             </base:PropertyBag>
+           </uxc:DataField>
+         </uxc:Structure>        
+    </uxc:DataModel>
+
+    <uxc:EventHandlers id="e0GEm95gTq6TmlbvagGUe0">
+      <uxc:EventHandler id="2z0UHyfVXa6dSOVtDh5IYm" name="SaveHandler">
+        <uxc:WindowAction id="EcgJtU8UbacVAsBqXc2EIW" name="Save" action="Save" />
+      </uxc:EventHandler>
+      <uxc:EventHandler id="a2kNyfAoMq2YInIOc8Pz1G" name="CreateHandler" eventType="simple">
+        <uxc:BoOperation id="40_yiE2sH4El8zfDDI2LsW" name="Create" proxyName="ARYSalesInfo" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" operation="Create" />
+      </uxc:EventHandler>
+
+            
+
+
+      
+			<uxc:EventHandler id="sICdgFRIoq2Ygm4HxxqCyG" name="ViewAllHandler">
+				<uxc:BoOperation id="6ZMrk3qm0awumsdySc$qkW" name="Operation1" proxyName="ARYSalesInfo" esrNamespace="http://refsystems.sap.com/YA5SORQOY_" operation="Read">
+  					<uxc:BoOperationParameter id="txzt52_XLK6E9jLmcX1HRm" name="NavKey" bind="/Root/OBN_NAV_KEY" type="nodeId" path="/Root/ARYSalesInfo/NodeID" />  
+  				</uxc:BoOperation>
+  		</uxc:EventHandler>
+
+      <uxc:EventHandler id="vAommTVlWKEQiwTg_NxrQm" name="CloseHandler">
+     <uxc:WindowAction id="XgQfW7R1pa6sEXgr_fz_K0" name="Operation" action="Close" />
+   </uxc:EventHandler>
+ </uxc:EventHandlers>
+    <uxc:ModelChanges />
+  </uxc:Implementation>
+  <uxc:Navigation id="S$lJhzLTTqQXl_ly4VsLnW" />
+  <uxc:EmbeddedComponents id="0GA_tdeGNqwVjdI04FCSzW" />
+  <uxc:RBAMData id="50ecLbjAy4MOrdNhbfYrE0" accessCheckMode="PrivilegedExceptAccessControlledBusinessObjects">
+    <uxc:AccessControlledBusinessObject id="xyFiVTRY_qQOYNGhlRWsWW" BO="ARYSalesInfo" BONS="http://refsystems.sap.com/YA5SORQOY_" unrestrictedAccess="true" />
+   </uxc:RBAMData>
+  <uxc:Description id="zs88KqsAVaMKDL3Z_faRDG" textPoolId="DTIBpVjcgqQbOYm3S4vKjW" />
+
+  <Tags id="7UGpWxSINKU9cuGqT0IWHG">
+          </Tags>
+  
+  <UXView id="Bpg7a1BnnK6cGvWTJ228OG" patternType="objectInstance" checkClassification="Standard" checkMode="Both">
+    <uxv:IdentificationRegion id="1GC_8KDui4UOJ9kNi3qAEW">
+      <uxv:Title id="PVPq6vaMIq_VzN5TFnzWtG" textPoolId="cd814d84b1254e01b1b6f092479ed179" />
+    </uxv:IdentificationRegion>
+    <uxv:ContextualNavigationRegion id="h9yz0FHc4a_lKGh_KxYJeG">
+      <uxv:ViewSwitchNavigation id="z0GdRKlweKM$ZDOh9N4VPW">
+        <uxv:NavigationItem id="vrKkAihq8KcXjwFjX2wm5W" navigationItemId="NavigationItem_jwfa0SEV1KI6_3JN7GyKWm">
+          <base:PropertyBag id="Vw7Yv7kO2a2Cd$XcAgR_40">
+            <base:Property id="tBycSHg6w4kmHGQTb3rTN0" name="NavigationTarget" value="" />
+          </base:PropertyBag>
+          <uxv:Title id="RSiShoqtXqEvBg16RQGXk0" textPoolId="1c6dbd827ce248b4992fac68439bcf41" />
+        </uxv:NavigationItem>
+        <uxv:NavigationItem id="C0bo7Qy7zqY_c3JPaEq9Rm" navigationItemId="NavigationItem1_Ue5VkLVxYa2G6mbKghBFXm">
+          <base:PropertyBag id="XgOn58cGu4_Hi7UWHvL090">
+            <base:Property id="NtgWFIevuK2riw3I5RbMvm" name="NavigationTarget" value="" />
+          </base:PropertyBag>
+          <uxv:Title id="eEpDAsb4R4EwH7iZhVZaFG" textPoolId="8898aff204454a91b0db5f1cbeb219c2" />
+        </uxv:NavigationItem>
+        <uxv:NavigationItem id="A3q2fObDWKY2CpwEEnQKVW" navigationItemId="NavigationItem2_9lZlohXyV4MHv4jszm8wcG">
+          <base:PropertyBag id="vPdORFa3wqcrJU8oTZp$GG">
+            <base:Property id="NKWkypnLF4UCZztQN9Ykvm" name="NavigationTarget" value="" />
+          </base:PropertyBag>
+          <uxv:Title id="DLdpbqrkEKw3N1_EGogBLm" textPoolId="72d10059fa2543c280abbe2b092f4e61" />
+        </uxv:NavigationItem>
+        <uxv:NavigationItem id="D9sfIXiFZKQVBaOO6SMoV0" navigationItemId="NavigationItem3_b2OdjH_iKa6Gjar_bnXPHm">
+          <base:PropertyBag id="cQHP1PoiNqEl9Uie921E_G">
+            <base:Property id="k5nhWNg93KY96cws9aSseG" name="NavigationTarget" value="" />
+          </base:PropertyBag>
+          <uxv:Title id="y1xWJyAiB4UyCNJVOukuyG" textPoolId="586dc08ebd844fe0a0237cd94ebd353e" />
+        </uxv:NavigationItem>
+        <uxv:NavigationItem id="jnmtk83HmKUFjoPXrYKgnG" navigationItemId="NavigationItem4_Bdnm29gZ9akaOKfrn0yUUm">
+          <base:PropertyBag id="lRRVkbrz8qQZwUbA5VQPN0">
+            <base:Property id="c$ZCazoBm4kuHayAag6um0" name="NavigationTarget" value="" />
+          </base:PropertyBag>
+          <uxv:Title id="7585kA_DHKc1pGaExvOnlG" textPoolId="ffde5dd1103f4c8f90abfc1f28ba3e4a" />
+        </uxv:NavigationItem>
+        <uxv:SelectedNavigationItemId id="57daEC_8_aEhz2$OI0T$$W" bindingExpression="/Root/UIState/ViewSwitchSelectedItem" />
+      </uxv:ViewSwitchNavigation>
+      <uxv:FunctionBar id="BDlGS_gSwqwEjecUamaX9m">
+        <uxv:ButtonGroup id="H2M9XNn56qogCBNXpM3DTW" name="ActionButtons">
+          <uxv:Button id="_Wv5nG_0RqAXtLfZ9QqrEm" name="Save" onClick="SaveHandler" style="Standard">
+            <uxv:Text id="rTYbk8neR4Mx7vRr1fWO$G" textPoolId="e3bbca08e04245d380a3491fa150ef7b" />
+          </uxv:Button>
+		  <uxv:Button id="wlDzWUDSA4sEnJR0t_W5GW" name="Close" onClick="CloseHandler" style="Cancel">
+              <uxv:Text id="jZo49xtTt4UblNsxNv5PuG" textPoolId="b6d3802bfa274f33a8085780fb212d02" />
+            </uxv:Button>
+		</uxv:ButtonGroup>
+          			
+			  <uxv:ButtonGroup id="_fYeoij524YxoRJO3Cy0Xm" name="ApplicationSpecificButtons">
+		 
+          </uxv:ButtonGroup>
+      </uxv:FunctionBar>
+    </uxv:ContextualNavigationRegion>
+    <uxv:ViewContainerRegion id="aAf0JbJ6C4o31qapXFaeSm">
+      <uxv:View id="_ErGk7B$iqgdXmAxmkLSc0" columns="2" rows="2" navigationItemId="NavigationItem_jwfa0SEV1KI6_3JN7GyKWm">
+        <uxv:PaneContainer id="_nKO8XXJr4IkWvnTG79G5m" column="0" row="0" colSpan="2" rowSpan="2">
+          <uxv:FormPane id="mkmo1qdNKqo7buT$U0$Zj0">
+            <uxv:SectionGroup id="vSMJXBECX4gXunrJDAVXH0" column="0" row="0" showGroupName="true">
+              <base:PropertyBag id="zy3ylzOgbKw40HAwcX2UdW">
+                <base:Property id="m8HUqhLOJKA0rZlRZaNUmm" name="Navigation" value="" />
+              </base:PropertyBag>
+              <uxv:SectionGroupName id="xLE0RN6KH4gFrxmYxPavdG" textPoolId="zkONqtbQ7aUwmga20vcEv0" />
+              
+                                       <uxv:SectionGroupItem id="stqA7utZ1EO6k0kwUiQrrg">
+                            <uxv:Label id="gkvCeaVckUOTAhVaMLLAUg" textPoolId="AJgGXvpNQEmOVy1_Ty9jig"/>
+              <uxv:InputField id="XFVn7RJsCUiLhCedtrtskA" name="salesOrderID" cctsType="identifier">
+									<uxv:IdentifierCCTSConfig id="bf9A41YEFE6swyX7aZnfQg" interpretAsInteger="false" />
+									
+									<uxv:Value id="57KcaqRNCE6zSATcPLmqiQ" bindingExpression="/Root/ARYSalesInfo/salesOrderID">
+										<!-- <base:PropertyBag id="TD1I9FEbBkOuDi5LIKHWaQ">
+											<base:Property id="x2e3tV_CTkWZKsu_1VsPFQ" name="Name" value="" />
+										</base:PropertyBag> -->
+									</uxv:Value>
+									</uxv:InputField>
+                          </uxv:SectionGroupItem>
+                                        <uxv:SectionGroupItem id="rXNGY0adiUeopNb3pOVRbQ">
+                            <uxv:Label id="1oCg6i_OAUq8MzKw8NoSrg" textPoolId="1KWmifPaoU_4ClB0Fh7dmw"/>
+              <uxv:InputField id="2tK1R7wMKUC3DUJ7q9wymQ" name="salesOrderDesc" cctsType="description">
+									
+									<uxv:Value id="m_rhNHZARUWIabx0wqXtQA" bindingExpression="/Root/ARYSalesInfo/salesOrderDesc">
+										<!-- <base:PropertyBag id="AVD4obsF1U69QV8MjYIBTQ">
+											<base:Property id="6UxMZnLZeUWbZWUVRzcuhQ" name="Name" value="" />
+										</base:PropertyBag> -->
+									</uxv:Value>
+									</uxv:InputField>
+                          </uxv:SectionGroupItem>
+                                        <uxv:SectionGroupItem id="s649CE6mVEeM3OBp85tIfA">
+                            <uxv:Label id="xYd2zdF3xEiS14QSgf6dQA" textPoolId="DcE2qSbQl0Stomd96Tx3FA"/>
+              <uxv:InputField id="w6BwC6bxiEmYdtDw8ShRtQ" name="SalesOrderDate" cctsType="date">
+									<uxv:DateCCTSConfig id="AsP4E5TmM0yCCIKjWe8SOQ" />
+									
+									
+									<uxv:Value id="P6Nr2zottk_U3aLlmMiDDQ" bindingExpression="/Root/ARYSalesInfo/SalesOrderDate">
+										<!-- <base:PropertyBag id="7Dd1KIQAD0q7_bDVOzsx6w">
+											<base:Property id="WWueUFDN1E2eY4MsqtchdA" name="Name" value="" />
+										</base:PropertyBag> -->
+									</uxv:Value>
+									</uxv:InputField>
+                          </uxv:SectionGroupItem>
+                                        <uxv:SectionGroupItem id="Qc2w2CIbQEeLpAzaN3EQ3A">
+                            <uxv:Label id="yCPJYL2cXE_zGRLgMnbwdA" textPoolId="JhARpBKLHkyCMzXWqYdASQ"/>
+              <uxv:InputField id="blfhra6hskW_G8RZFtptmQ" name="CustomerID" cctsType="identifier">
+									<uxv:IdentifierCCTSConfig id="i_HiGVNjOEaSWbWpJhrtAw" interpretAsInteger="false" />
+									
+									<uxv:Value id="AoWPKy5_ukegwVVXZ5r0PA" bindingExpression="/Root/ARYSalesInfo/CustomerID">
+										<!-- <base:PropertyBag id="qXUObnnRAkeQZEegSjYo3w">
+											<base:Property id="cIaWdsFmAE2yZdvrVcrAmA" name="Name" value="" />
+										</base:PropertyBag> -->
+									</uxv:Value>
+									</uxv:InputField>
+                          </uxv:SectionGroupItem>
+                                        <uxv:SectionGroupItem id="ODa12Way0Ey4kYAXxtoKBQ">
+                            <uxv:Label id="gwFSJ6FMEESo1o1tC0wRCg" textPoolId="tOb0_NZgVEqY_I57XWBHQw"/>
+              <uxv:InputField id="Nx361e3pJ0e3dlouK6zdUw" name="CustomerName" cctsType="description">
+									
+									<uxv:Value id="iJ8KX13KB0u2dOfnmUUn3A" bindingExpression="/Root/ARYSalesInfo/CustomerName">
+										<!-- <base:PropertyBag id="fAE5hKZaQEO0K2DGlqXUtw">
+											<base:Property id="FviTO01BlE6rKyoT0t9AqA" name="Name" value="" />
+										</base:PropertyBag> -->
+									</uxv:Value>
+									</uxv:InputField>
+                          </uxv:SectionGroupItem>
+                                        <uxv:SectionGroupItem id="iRSLwnoFA0iv1VsuzklMdA">
+                            <uxv:Label id="oPVAYHhH2EGzq1vP6UCO3g" textPoolId="WSXYkMoAuEyXHENZuIHSyg"/>
+              <uxv:CompoundField id="VcsY5Ma4ukK2g7eFnSFh0A" name="SalesOrderPrice" cctsType="amount" structureBinding="/Root/ARYSalesInfo/SalesOrderPrice">
+									<uxv:InputField id="1WAgAh5ETEu_V7yAWdoU9Q" name="content" cctsType="amount">
+										
+										<uxv:Value id="7xB5JsADYUO67diwkuJTXQ" bindingExpression="/Root/ARYSalesInfo/SalesOrderPrice/content">
+											<!-- <base:PropertyBag id="0EWl9ZI4HUatqKG_brlGCg">
+												<base:Property id="G8wn1pHndk2xr60efYrE8Q" name="Name" value="" />
+											</base:PropertyBag> -->
+										</uxv:Value>
+										</uxv:InputField>
+									<uxv:DropDownListBox id="3V3mFn35RECtfIzb4FokdQ" name="currencyCode" cctsType="code">
+										<uxv:CodeCCTSConfig id="F33TABKAIE_l30FDsQHHbg" />
+										
+										<uxv:Value id="S56N7d1g4EOB0a8QBql0Bg" bindingExpression="/Root/ARYSalesInfo/SalesOrderPrice/currencyCode">
+											<!-- <base:PropertyBag id="XqjnWwzkAEe2mF3PO0l9fQ">
+												<base:Property id="0I4OOpNYfEKt1ShZ2Rjv0g" name="Name" value="" />
+											</base:PropertyBag> -->
+										</uxv:Value>
+										</uxv:DropDownListBox>
+								</uxv:CompoundField>
+                          </uxv:SectionGroupItem>
+                          </uxv:SectionGroup>
+          </uxv:FormPane>
+        </uxv:PaneContainer>
+      </uxv:View>
+      <uxv:View id="N4Y5BFvzuasNFvcvYPSYmW" columns="2" rows="2" navigationItemId="NavigationItem1_Ue5VkLVxYa2G6mbKghBFXm" />
+      <uxv:View id="SOnyJXESR4wEXH1IBkPs3G" columns="2" rows="2" navigationItemId="NavigationItem2_9lZlohXyV4MHv4jszm8wcG" />
+      <uxv:View id="gPBF_IkXdKcWiGKrwPfmtW" columns="2" rows="2" navigationItemId="NavigationItem3_b2OdjH_iKa6Gjar_bnXPHm" />
+      <uxv:View id="m2Yr7JBJV4U$C87qmB1q_m" columns="1" rows="1" navigationItemId="NavigationItem4_Bdnm29gZ9akaOKfrn0yUUm" />
+    </uxv:ViewContainerRegion>
+    <uxv:ActionForms />
+  </UXView>
+  <TextPool>
+    <base:TextBlock language="EN" masterLanguage="true" currentLanguage="true">
+      <base:TextPoolEntry id="oDl1EhIL$aEVczFMn5i0KG" textUuid="cd814d84b1254e01b1b6f092479ed179" text="ARYSalesInfo : &lt;ID and/or Description&gt;" textCategory="XTIT" />
+      <base:TextPoolEntry id="D7dONOlLD4ohDAEGe7d11G" textUuid="e3bbca08e04245d380a3491fa150ef7b" text="Save" textCategory="XBUT" />
+      <base:TextPoolEntry id="vg1t2LcoIqcpE7Lcvt04TW" textUuid="b6d3802bfa274f33a8085780fb212d02" text="Close" textCategory="XBUT" />
+      <base:TextPoolEntry id="qDlO8X5JKqka5Y8gFqo6u0" textUuid="1c6dbd827ce248b4992fac68439bcf41" text="General" textCategory="XTBS" />
+      <base:TextPoolEntry id="BBUC7XLfP4gpHz0SqtF_km" textUuid="8898aff204454a91b0db5f1cbeb219c2" text="Line Items" textCategory="XTBS" />
+      <base:TextPoolEntry id="O8rfcZ16PK2kaN5Lt_uSb0" textUuid="72d10059fa2543c280abbe2b092f4e61" text="Changes" textCategory="XTBS" />
+      <base:TextPoolEntry id="j$hVjWTNbqwmSJA1YyQus0" textUuid="586dc08ebd844fe0a0237cd94ebd353e" text="Notes" textCategory="XTBS" />
+      <base:TextPoolEntry id="T66$5XtK5qo7Lyw_NFGR20" textUuid="ffde5dd1103f4c8f90abfc1f28ba3e4a" text="Attachments" textCategory="XTBS" />
+      <base:TextPoolEntry id="VQbXjneCqaIk2lcoo3Hd0m" textUuid="zkONqtbQ7aUwmga20vcEv0" text="FieldGroup" textCategory="XGRP" />
+      <base:TextPoolEntry id="25mWfzdlmKQi6vXK0_xXQW" textUuid="DTIBpVjcgqQbOYm3S4vKjW" text="ARYSalesInfo_OIF" textCategory="YEXP" />
+	      <base:TextPoolEntry id="28mm0dKIFU62x_cXxSceNQ" textUuid="AJgGXvpNQEmOVy1_Ty9jig" text="Sale Order ID" esrTextId="YA5SORQOY_855060D82286585C" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="3H3iG3_YsECOzNChWe9IKg" textUuid="1KWmifPaoU_4ClB0Fh7dmw" text="Sale Order Description" esrTextId="YA5SORQOY_F8A3E13078EE854E" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="1YR30bH3skSAZDekxXlHNw" textUuid="DcE2qSbQl0Stomd96Tx3FA" text="Sale Order Date" esrTextId="YA5SORQOY_C4D436E33F5B9AF0" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="h7qasfMnfkuJAMZY7Q_F6g" textUuid="JhARpBKLHkyCMzXWqYdASQ" text="Customer ID" esrTextId="YA5SORQOY_5BBD46EFC907B988" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="ZJiK4Iz24kKrjkSuVPOe4g" textUuid="tOb0_NZgVEqY_I57XWBHQw" text="Customer Name" esrTextId="YA5SORQOY_ED9330E293E35E0C" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="6_DMwmhneUOG7uFgdFUC6Q" textUuid="WSXYkMoAuEyXHENZuIHSyg" text="Total Sale Order Price" esrTextId="YA5SORQOY_26DAAA057161B97A" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="RXWbRTPuLEy77w9tOfU3_g" textUuid="Puqo1cGfEEShErB7FFQndg" text="Total Sale Order Price" esrTextId="YA5SORQOY_26DAAA057161B97A" esrTextCategory="XFLD" textCategory="XFLD" />
+            <base:TextPoolEntry id="mZ4TsitsP0qComzy2QN9RQ" textUuid="VjAY4sgQRky_OjmVOlTSAQ" text="currencyCode" />
+          </base:TextBlock>
+  </TextPool>
+</UXComponent>
